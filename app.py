@@ -9,7 +9,7 @@ st.set_page_config(
     layout = 'wide'
 )
 MODEL_PATH = (
-    Path(__file__).resolve().parent/"artifacts"/"opslens_ticket_classifier.joblib"
+    Path(__file__).resolve().parent/"opslens_ticket_classifier.joblib"
 )
 
 TEAMS = {"application": "Application Support",
